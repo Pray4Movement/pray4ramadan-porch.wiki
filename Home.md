@@ -1,23 +1,30 @@
 Welcome to the pray4ramadan-porch wiki!
 
+Ramadan Porch Example: https://ramadandemo.pray4movement.org
 
-### Translation
-By default the Ramadan landing page will display in English.
+## Translation
+By default the Ramadan landing page will display in English but is available in multiple languages!
 
-https://ramadandemo.pray4movement.org
+![ramadan_languages](https://user-images.githubusercontent.com/24901539/156540105-b2351c70-fbd6-4cc4-befc-98b76b40cef3.gif)
 
-It can be displayed in other languages by adding the lang tag at the end of the url.
-
-https://ramadandemo.pray4movement.org/?lang=fr_FR
-
-Available languages
-- French: `fr_FR`
-
-
-To update or add translations see these 2 Poeditor apps:
+Translation for the Ramadan page and the Prayer sign up tool is done in Poeditor. 
 - The Ramadan Landing Page: https://poeditor.com/join/project?hash=PdVp8rnKfe
 - The Prayer Campaign Tool: https://poeditor.com/join/project?hash=yik32Z3OEf
 
-
-
 Changes made in poeditor need to be imported in to the Ramadan Landing Page plugin and the Prayer Campaign Plugin. Please let us know if this is waiting on us and allow us time to import the changes.
+
+## Configurable Text
+
+We’ve made some text configurable in the Ramadan Porch Settings. Find these by clicking the  “page settings” link at the bottom of your landing page.
+
+Here you can choose the default text that will show up for any language.
+And you can set the text that will show depending on which language the page is displayed in.
+
+![set-lang](https://user-images.githubusercontent.com/24901539/156541625-88d0d657-e886-41ca-b229-0b39f2aa35c9.gif)
+Note: don't forget to click the "Update" button at the bottom.
+
+## Configurable Text Locations
+![image1](https://user-images.githubusercontent.com/24901539/156541344-1744bcf5-2a7b-43b6-bff1-533c8389277a.png)
+![image2](https://user-images.githubusercontent.com/24901539/156541356-11d31133-7226-4d8e-8916-13b2945c8398.png)
+![image4](https://user-images.githubusercontent.com/24901539/156541383-11a2c9d6-2387-431e-802b-25164608ec40.png)
+
