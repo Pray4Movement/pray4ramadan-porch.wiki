@@ -1,13 +1,13 @@
-We've put together some starter prayer fuel that for each day of the Ramadan campaign.
-A prayer fuel page is schedule for and published on each day of the month.
+We've put together starter "prayer fuel" content for each day of the Ramadan campaign.
+A prayer fuel page is scheduled for and published daily during Ramadan like a scheduled blog post.
 
-A link will be included When the user gets a reminder notification email for the day's prayer time.
+A link to the page will be included in the user's reminder notification email for that day's prayer time.
 
 Example: https://ramadandemo.pray4movement.org/prayer/list
 
-To install the prayer fuel, go to the ramadan porch settings and then the "Starter Content" tab.
+To install the prayer fuel content, go to the ramadan porch "settings" and then click on the "Starter Content" tab.
 
-Here you will be able to install the starter content in English. And in other languages if available. If the starter content is not available in a language you have the option to create the posts in English for that language for you to modify as you wish. 
+Here you will be able to install the starter content in English and/or in other available languages. If the starter content is not available in a language, you have the option to create the posts in English for users of that language, then you can modify the posts as you wish and replace the content as needed. 
 
 ![image](https://user-images.githubusercontent.com/24901539/156543786-462e2768-66c9-46c5-9cb0-dfdb5052188d.png)
 
@@ -16,7 +16,7 @@ We've made it possible to specify the location name and people name. Some langua
 Once installed:
 ![image](https://user-images.githubusercontent.com/24901539/156544943-b2855c44-f47e-48a3-9243-1e04d96ec1e5.png)
 
-In the porch posts list you'll see a post for each of the days. Here we have English and Spanish:
+In the porch posts list, you will see a post for each day. Here we have English and Spanish, so it shows two posts for each day and marked with their language flag:
 ![image](https://user-images.githubusercontent.com/24901539/156545178-cf0e23b7-0d77-4263-8f5b-f5b2a6c1b3b6.png)
 
 Feel free to modify these as you wish.
