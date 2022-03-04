@@ -1,6 +1,13 @@
 Welcome to the Pray4Ramadan Porch (landing page) wiki!
 
-Ramadan landing page demo example: https://ramadandemo.pray4movement.org
+Here is a Ramadan landing page example: https://ramadandemo.pray4movement.org
+
+The main elements of the Ramadan landing page template include:
+* Campaign dates
+* Campaign status
+* Theme color
+* Text customization
+* * Location name
 
 ## Translation
 By default the Ramadan landing page will display in English, but is available in multiple languages!
