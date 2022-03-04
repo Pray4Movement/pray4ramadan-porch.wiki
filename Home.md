@@ -15,12 +15,12 @@ Changes made in Poeditor will need to be imported in to the Ramadan Porch (landi
 
 ## Configurable Text
 
-We’ve made some text configurable in the Ramadan "Porch" Settings. Find these by clicking the  “page settings” link at the bottom of your landing page.
+We’ve made several text areas configurable in the Ramadan "Porch" Settings so that you can customize your landing page to better fit your context. Find these customization areas by clicking the  “page settings” link at the bottom of your landing page.  You will then be taken to the administrative section of your site where the text can be edited.
 
-Here you can choose the default text that will show up for any language.
-And you can set the text that will show depending on which language the page is displayed in.
+In each text area, you can choose default text that will show up for any language or you can set the text so that different text will show depending on which language the page is displayed in.
 
 ![set-lang](https://user-images.githubusercontent.com/24901539/156541625-88d0d657-e886-41ca-b229-0b39f2aa35c9.gif)
+
 Note: don't forget to click the "Update" button at the bottom.
 
 ## Configurable Text Locations
