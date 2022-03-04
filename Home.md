@@ -7,7 +7,9 @@ The main elements of the Ramadan landing page template include:
 * Campaign status
 * Theme color
 * Text customization
-* * Location name
+ * Location name
+ * People name
+ * 
 
 ## Translation
 By default the Ramadan landing page will display in English, but is available in multiple languages!
