@@ -29,3 +29,26 @@ Feel free to modify these as you wish.
 
 ## Other languages default to English if not installed
 ![image](https://user-images.githubusercontent.com/24901539/156547421-a362f7b2-5466-4196-a871-fafbaead8206.png)
+
+
+# Prayer fuel translation
+The prayer fuel uses a couple placeholders to be replace with the location and the people group name.
+
+### Location name. 
+
+Use `[location_name]` in the translation as so:
+
+![image](https://user-images.githubusercontent.com/24901539/160387410-3c1844b3-d5c9-4453-b6f2-e77c58177a8f.png)
+
+### People Name
+
+Options:
+- `[people_name]` for gender neutral languages like English
+- `[people_plural_femenine]` and
+- `[people_plural_masculine]` for languages with gender
+
+![image](https://user-images.githubusercontent.com/24901539/160387812-c5b983da-ff31-4a83-b03a-aa8595006ecd.png)
+
+
+
+
