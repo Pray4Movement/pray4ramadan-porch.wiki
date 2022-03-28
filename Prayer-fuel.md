@@ -44,7 +44,7 @@ Use `[location_name]` in the translation as so:
 
 Options:
 - `[people_name]` for gender neutral languages like English
-- `[people_plural_femenine]` and
+- `[people_plural_feminine]` and
 - `[people_plural_masculine]` for languages with gender
 
 ![image](https://user-images.githubusercontent.com/24901539/160387812-c5b983da-ff31-4a83-b03a-aa8595006ecd.png)
